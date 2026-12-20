@@ -1,23 +1,31 @@
-<div align="center">
+<a href="https://bruno-de-cruz.vercel.app/?lang=en">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="images/buenos-aires.png">
+    <img width="100%" src="images/buenos-aires.gif" alt="A paper plane flies from a Buenos Aires rooftop toward Saturn. Open my portfolio.">
+  </picture>
+</a>
 
-# Bruno De Cruz
+## Hi, I’m Bruno
 
-**AI & Data Builder**
+I’m a **Data Scientist at Mercado Libre** in Buenos Aires. I build models to detect fraud and account takeovers without blocking legitimate purchases.
 
-I like small tools, useful data, and products that start from real problems.
+I study AI Engineering at **Universidad de San Andrés**. Outside work, I’ve been experimenting with reinforcement learning for drones and tracking data from football matches.
 
-Data Scientist at Mercado Libre. Studying AI Engineering at Universidad de San Andres.
+[Portfolio](https://bruno-de-cruz.vercel.app/?lang=en) · [LinkedIn](https://www.linkedin.com/in/bruno-de-cruz/) · [Email](mailto:brunodecruz.05@gmail.com)
 
-<br />
+### Selected projects
 
-`Python` `PyTorch` `Pandas` `Azure` `Node.js` `Next.js` `React` `SQL`
+<img align="left" width="52" src="images/quad.png" alt="">
 
-<br />
+**[Drone flight control](https://bruno-de-cruz.vercel.app/vuelo.html?lang=en)**  
+I tested a Transformer trained with PPO. Across 976 matched simulations, our full controller reduced average peak altitude loss after a rotor failure from **54.8 to 44.6 cm**.
 
-Building, learning, shipping.
+<img align="left" width="52" src="images/signal.png" alt="">
 
-<br />
+**[Propeller anomaly detection](https://bruno-de-cruz.vercel.app/anomalias.html?lang=en)**  
+I trained convolutional networks to estimate blade damage from vibration signals. Our poster received a special mention at **SCIAA 2025**.
 
-[LinkedIn](https://www.linkedin.com/in/bruno-de-cruz/) · [Email](mailto:brunodecruz.05@gmail.com)
+<img align="left" width="52" src="images/football.png" alt="">
 
-</div>
+**[Pitch Dynamics](https://bruno-de-cruz.vercel.app/pitch-dynamics.html?lang=en)**  
+I built a model to estimate ball possession from player movement and prepared it for CPU inference. Our team analyzed **199,319 frames** of Barcelona vs. Athletic Club.
